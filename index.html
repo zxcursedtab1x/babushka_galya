@@ -1,0 +1,53 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Бабушка Галя, с Новым годом!</title>
+<link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet"><style>
+body{margin:0;min-height:100vh;background:linear-gradient(#050a1f,#3d1f4f 55%,#07102a) fixed;color:#fff8ec;font:500 22px/1.55 "Cormorant Garamond",Georgia,serif;text-align:center;overflow-x:hidden}
+.au{position:fixed;inset:-20% -30% 40%;background:radial-gradient(ellipse 40% 30% at 30% 45%,#ffc6a866,transparent),radial-gradient(ellipse 45% 22% at 70% 60%,#3fffc044,transparent);filter:blur(30px);animation:au 9s ease-in-out infinite alternate}
+@keyframes au{to{transform:translate(8%,6%) skewX(-12deg)}}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+main{position:relative;max-width:560px;margin:auto;padding:0 22px 60px}
+.gar{display:flex;justify-content:space-between;border-top:2px solid #fff3;margin:0 -22px}
+.gar span{width:12px;height:18px;border-radius:50%;margin-top:3px;background:#ffd166;box-shadow:0 0 14px 4px #ffd166aa;animation:bl 1.4s infinite alternate}
+.gar span:nth-child(3n){background:#ff6b81;box-shadow:0 0 14px 4px #ff6b81aa;animation-delay:.5s}
+.gar span:nth-child(3n+1){background:#ffc6a8;box-shadow:0 0 14px 4px #ffc6a8;animation-delay:.9s}
+@keyframes bl{to{opacity:.35}}
+h1{font:400 clamp(44px,12vw,72px)/1.1 "Marck Script",cursive;margin:34px 0 26px;background:linear-gradient(100deg,#fff 30%,#ffc6a8 50%,#fff 70%) 0/250%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 5s linear infinite;padding-bottom:6px}
+@keyframes sh{to{background-position:-250% 0}}
+.globe{display:block;width:min(100%,360px);margin:auto;filter:drop-shadow(0 0 30px #ffc6a888)}
+.card{background:#ffffff14;border:1px solid #ffffff40;border-radius:26px;padding:8px 22px;margin:30px 0;backdrop-filter:blur(8px)}
+#r{margin-top:26px}
+button{font:700 24px "Cormorant Garamond",Georgia,serif;padding:18px 38px;border:0;border-radius:50px;color:#1b1030;background:linear-gradient(120deg,#fff1b8,#ffc6a8);box-shadow:0 0 30px #ffc6a8;cursor:pointer;animation:pu 1.6s ease-in-out infinite alternate}
+@keyframes pu{to{transform:scale(1.06)}}
+button:focus-visible{outline:3px solid #fff;outline-offset:5px}
+.g{background:#fffaf0;color:#2a1c33;border-radius:18px;padding:10px 22px;outline:2px solid #c99b3f;outline-offset:-10px;box-shadow:0 0 50px #ffc6a8;animation:po .8s cubic-bezier(.2,1.6,.4,1)}
+@keyframes po{from{transform:scale(.3) rotate(-8deg);opacity:0}}
+.g b,.sign{font:400 31px/1.4 "Marck Script",cursive}
+[hidden]{display:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}canvas{display:none}h1{color:#fff}}
+</style></head><body><div class="au"></div><canvas id="c"></canvas><main>
+<div class="gar"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<h1>Бабушка Галя, с Новым годом!</h1>
+<svg class="globe" viewBox="0 0 300 340" aria-hidden="true"><defs><clipPath id="k"><circle cx="150" cy="140" r="132"/></clipPath><radialGradient id="gl" cx=".35" cy=".3" r=".75"><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#cfe6ff" stop-opacity=".55"/></radialGradient></defs>
+<g clip-path="url(#k)"><rect width="300" height="280" fill="#142457"/><circle cx="215" cy="60" r="22" fill="#ffefbd"/><circle cx="225" cy="53" r="20" fill="#142457"/>
+<path d="M0 210Q80 165 170 210T300 195V280H0Z" fill="#a9bdea"/>
+<path d="M165 225v-55l40-34 40 34v55z" fill="#8a4f3d"/><path d="M155 176l50-43 50 43" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M178 180h20v20h-20zM214 180h20v20h-20z" fill="#ffd166"/>
+<path d="M90 75l30 44h-16l30 42h-18l30 46H34l30-46H46l30-42H60z" fill="#1d7556"/><text x="90" y="80" font-size="30" text-anchor="middle" fill="#ffd166">★</text>
+<g fill="#ffd166"><circle cx="90" cy="115" r="5"/><circle cx="72" cy="158" r="5" fill="#ff6b81"/><circle cx="108" cy="150" r="5"/><circle cx="62" cy="198" r="5"/><circle cx="116" cy="195" r="5" fill="#ff6b81"/></g>
+<path d="M0 230Q90 205 180 232T300 222V280H0Z" fill="#f2f6ff"/></g>
+<circle cx="150" cy="140" r="132" fill="url(#gl)" stroke="#dcecff" stroke-width="3"/><path d="M50 105Q70 45 135 28" stroke="#fff" stroke-width="9" stroke-linecap="round" fill="none" opacity=".7"/>
+<path d="M62 250h176l22 75H40z" fill="#6b2f2a"/><path d="M58 264h184M44 312h212" stroke="#e7bd62" stroke-width="5"/><text x="150" y="297" font-size="24" text-anchor="middle" fill="#ffe3a1" font-family="Georgia">2027</text></svg>
+<div class="card"><p>Желаю тебе здоровья, тепла и хорошего настроения. Пусть нас разделяют километры, я всё равно помню о тебе и очень люблю.</p></div>
+<button id="b">🎁 Открыть подарок</button>
+<div class="g" id="g" role="status" hidden><p>Подарочный сертификат</p><p><b>Долгий видеозвонок, когда захочешь: расскажу все новости и никуда не буду спешить.</b></p><p>Одноразовый, действует весь 2027 год</p></div>
+<button id="r" hidden>🎆 Посмотреть ещё раз</button>
+<p>С любовью и наилучшими пожеланиями,</p><p class="sign">Твой внук Максим</p></main>
+<script>
+var x=c.getContext("2d"),W,H,S=[],F=[];
+function size(){W=c.width=innerWidth;H=c.height=innerHeight}size();onresize=size;
+for(var i=0;i<110;i++)S.push({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*3,v:.4+Math.random()});
+function boom(){var px=W*(.15+Math.random()*.7),py=H*(.12+Math.random()*.4),h=Math.random()*360;for(var i=0;i<60;i++){var a=Math.random()*6.28,v=1+Math.random()*5;F.push({x:px,y:py,a:Math.cos(a)*v,b:Math.sin(a)*v,t:80,h:h})}}
+function draw(){x.clearRect(0,0,W,H);x.fillStyle="#ffffffcc";S.forEach(function(p){p.y+=p.v;p.x+=Math.sin(p.y/40)*.5;if(p.y>H){p.y=-5;p.x=Math.random()*W}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});
+F=F.filter(function(p){p.x+=p.a;p.y+=p.b;p.a*=.97;p.b=p.b*.97+.05;x.fillStyle="hsla("+p.h+",100%,70%,"+p.t/80+")";x.fillRect(p.x,p.y,3.5,3.5);return --p.t>0});requestAnimationFrame(draw)}
+draw();
+var T2=[];b.onclick=function(){r.hidden=false;b.hidden=true;g.hidden=false;g.scrollIntoView({behavior:"smooth",block:"center"});for(var i=0;i<9;i++)T2.push(setTimeout(boom,i*350))};
+r.onclick=function(){T2.forEach(clearTimeout);T2=[];F=[];g.hidden=true;r.hidden=true;b.hidden=false;scrollTo({top:0,behavior:"smooth"})};
+</script></body></html>
